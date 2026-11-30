@@ -3,3 +3,5 @@ const b: number = 2;
 const c: number = a + b;
 
 console.log(c);
+
+console.log(a + b);
